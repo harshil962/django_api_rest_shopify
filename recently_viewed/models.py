@@ -9,6 +9,11 @@ class RecentlyViewedProduct(models.Model):
 
     title = models.CharField(max_length=255)
 
+    category = models.CharField(
+        max_length=255,
+        default="Products"
+    )
+
     price = models.DecimalField(
         max_digits=10,
         decimal_places=2
@@ -49,4 +54,3 @@ class RecentlyViewedProduct(models.Model):
 
     def __str__(self):
         return self.title
-        
